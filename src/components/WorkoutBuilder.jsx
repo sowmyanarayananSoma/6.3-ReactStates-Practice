@@ -1,5 +1,7 @@
 // 💪 Practice 2 — Workout Builder
 // Concepts: controlled input, updating arrays, updating objects — combined
+// ⚠️ This component will crash until you complete the steps below.
+// That's intentional — follow the steps to fix it!
 
 import { useState } from "react";
 
